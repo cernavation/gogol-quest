@@ -1,0 +1,23 @@
+# Dependencies & build
+node_modules
+dist
+dist-ssr
+*.local
+
+# Textbook PDF (local reference only, do not upload)
+Limba și literatura română (alolingvi).pdf
+micro-pdf
+*.pdf
+!public/pdf/
+!public/pdf/*.pdf
+
+# Vercel
+.vercel
+
+# Logs & OS
+.DS_Store
+*.log
+.env*
+
+# TypeScript incremental cache
+*.tsbuildinfo
